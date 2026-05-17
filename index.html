@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Popote Pilot</title>
+    <link rel="stylesheet" href="css/theme.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">P</div>
+          <div>
+            <strong>Popote Pilot</strong>
+            <span>Stocks & HACCP</span>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="Navigation principale">
+          <button class="nav-item active" data-view="dashboard">Tableau de bord</button>
+          <button class="nav-item" data-view="mercuriale">Mercuriale</button>
+          <button class="nav-item" data-view="recipes">Fiches techniques</button>
+          <button class="nav-item" data-view="stocks">Stocks</button>
+          <button class="nav-item" data-view="orders">Commandes</button>
+          <button class="nav-item" data-view="hygiene">Hygiene / HACCP</button>
+          <button class="nav-item" data-view="cave">Cave</button>
+          <button class="nav-item" data-view="planning">Planning</button>
+          <button class="nav-item" data-view="settings">Parametres</button>
+        </nav>
+
+        <div class="sidebar-card">
+          <span class="status-dot ok"></span>
+          <div>
+            <strong>Stockage local</strong>
+            <p>Les donnees sont sauvegardees dans ce navigateur.</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <section id="view-dashboard" class="view active" data-view-title="Tableau de bord"></section>
+        <section id="view-mercuriale" class="view" data-view-title="Mercuriale fournisseurs"></section>
+        <section id="view-recipes" class="view" data-view-title="Fiches techniques"></section>
+        <section id="view-stocks" class="view" data-view-title="Stocks"></section>
+        <section id="view-orders" class="view" data-view-title="Commandes fournisseurs"></section>
+        <section id="view-hygiene" class="view" data-view-title="Hygiene / HACCP"></section>
+        <section id="view-cave" class="view" data-view-title="Cave"></section>
+        <section id="view-planning" class="view" data-view-title="Planning"></section>
+        <section id="view-settings" class="view" data-view-title="Parametres"></section>
+      </main>
+    </div>
+
+    <div id="drawer-root" class="drawer-root" aria-hidden="true"></div>
+    <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="js/core.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/mercuriale.js"></script>
+    <script src="js/recipes.js"></script>
+    <script src="js/stocks.js"></script>
+    <script src="js/orders.js"></script>
+    <script src="js/hygiene.js"></script>
+    <script src="js/cave.js"></script>
+    <script src="js/planning.js"></script>
+  </body>
+</html>
